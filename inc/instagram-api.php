@@ -50,13 +50,25 @@ class Wpzoom_Instagram_Widget_API {
 	 */
 	public function get_items( $image_limit, $image_width ) {
 
-		$transient = 'zoom_instagram_is_configured';
+		if ( empty( $this->access_token ) ) {
+			return false;
+		}
+
+		$image_limit = absint( $image_limit );
+		$image_width = absint( $image_width );
+		$transient   = 'fashe_instagram_' . md5( $this->access_token . '|' . $image_limit . '|' . $image_width );
+		$cached      = get_transient( $transient );
+
+		if ( false !== $cached ) {
+			return is_array( $cached ) ? $cached : false;
+		}
 
 		$response = wp_remote_get( sprintf( 'https://api.instagram.com/v1/users/self/media/recent/?access_token=%s&count=%s', $this->access_token, $image_limit ) );
 	
 		
 		if ( is_wp_error( $response ) || 200 != wp_remote_retrieve_response_code( $response ) ) {
-			set_transient( $transient, false, MINUTE_IN_SECONDS );
+			// Not false: get_transient() could not tell that from "nothing stored".
+			set_transient( $transient, 'error', 10 * MINUTE_IN_SECONDS );
 
 			return false;
 		}
@@ -64,6 +76,12 @@ class Wpzoom_Instagram_Widget_API {
 				
 		
 		$data = json_decode( wp_remote_retrieve_body( $response ) );
+
+		if ( empty( $data->data ) || ! is_array( $data->data ) ) {
+			set_transient( $transient, 'error', 10 * MINUTE_IN_SECONDS );
+
+			return false;
+		}
 
 		$result = array();
 		$username = '';
