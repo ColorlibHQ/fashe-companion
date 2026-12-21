@@ -53,6 +53,28 @@ function fashe_after_import_setup() {
 }
 add_action( 'pt-ocdi/after_import', 'fashe_after_import_setup' );
 
+// The demo contact form needs a sender on this site's own domain. Mail servers
+// reject or hide messages that claim to come from another one.
+function fashe_set_demo_form_sender() {
+	if ( ! is_callable( array( 'WPCF7_ContactFormTemplate', 'from_email' ) ) ) {
+		return;
+	}
+
+	$forms = get_posts( array( 'post_type' => 'wpcf7_contact_form', 'post_status' => 'any', 'numberposts' => -1, 'fields' => 'ids' ) );
+
+	foreach ( $forms as $form_id ) {
+		foreach ( array( '_mail', '_mail_2' ) as $key ) {
+			$mail = get_post_meta( $form_id, $key, true );
+
+			if ( is_array( $mail ) && isset( $mail['sender'] ) && false !== strpos( $mail['sender'], 'wordpress@example.com' ) ) {
+				$mail['sender'] = str_replace( 'wordpress@example.com', WPCF7_ContactFormTemplate::from_email(), $mail['sender'] );
+				update_post_meta( $form_id, $key, wp_slash( $mail ) );
+			}
+		}
+	}
+}
+add_action( 'pt-ocdi/after_import', 'fashe_set_demo_form_sender', 5 );
+
 //disable the branding notice after successful demo import
 add_filter( 'pt-ocdi/disable_pt_branding', '__return_true' );
 
