@@ -81,7 +81,7 @@ if( ( 'Fashe' ==  $current_theme->get( 'Name' ) ) || ( $is_parent && 'Fashe' == 
 
     add_action( 'admin_notices', 'fashe_companion_admin_notice', 99 );
     function fashe_companion_admin_notice() {
-        $url = 'https://wordpress.org/themes/fashe/';
+        $url = 'https://colorlib.com/wp/themes/fashe/';
     ?>
         <div class="notice-warning notice">
             <p><?php printf( __( 'In order to use the <strong>Fashe Companion</strong> plugin you have to also install the %1$sFashe Theme%2$s', 'fashe-companion' ), '<a href="'.esc_url( $url ).'" target="_blank">', '</a>' ); ?></p>

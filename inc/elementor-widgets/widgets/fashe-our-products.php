@@ -182,16 +182,16 @@ class Fashe_Our_Products extends Widget_Base {
             <div class="tab01">
                 <ul class="nav nav-tabs" role="tablist">
                     <li class="nav-item">
-                        <a class="nav-link active" data-toggle="tab" href="#best-seller" role="tab"><?php esc_html_e( 'Best Seller', 'fashe' ); ?></a>
+                        <a class="nav-link active" data-toggle="tab" data-bs-toggle="tab" href="#best-seller" role="tab"><?php esc_html_e( 'Best Seller', 'fashe' ); ?></a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" data-toggle="tab" href="#featured" role="tab"><?php esc_html_e( 'Featured', 'fashe' ); ?></a>
+                        <a class="nav-link" data-toggle="tab" data-bs-toggle="tab" href="#featured" role="tab"><?php esc_html_e( 'Featured', 'fashe' ); ?></a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" data-toggle="tab" href="#sale" role="tab"><?php esc_html_e( 'Sale', 'fashe' ); ?></a>
+                        <a class="nav-link" data-toggle="tab" data-bs-toggle="tab" href="#sale" role="tab"><?php esc_html_e( 'Sale', 'fashe' ); ?></a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" data-toggle="tab" href="#top-rate" role="tab"><?php esc_html_e( 'Top Rate', 'fashe' ); ?></a>
+                        <a class="nav-link" data-toggle="tab" data-bs-toggle="tab" href="#top-rate" role="tab"><?php esc_html_e( 'Top Rate', 'fashe' ); ?></a>
                     </li>
                 </ul>
                 <?php 
