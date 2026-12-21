@@ -59,9 +59,11 @@ You can still use Fashe theme without this plugin but you won't be able to impor
 * Security: a contributor could place content in a post that changed the settings of the sliders and added HTML to them.
 * Security: the blog and product sections no longer list drafts of other users in the Elementor editor.
 * Security: the demo content no longer contains an Instagram token and a Google Maps key. If you imported the demo before, enter your own keys in the Customizer.
+* Security: the demo content no longer contains the Instagram posts of a person.
 * Security: the contact form of the demo content sent its messages to a private address. It now uses the administrator address of your site. If you imported the demo before, check the "To" address under Contact > Contact Forms > Mail.
 * Fixed: the map did not appear when the marker text was empty.
-* Fixed: the Instagram section asked Instagram on every page view. The answer is now kept for 30 minutes, errors for 10 minutes.
+* Fixed: the product tabs and the video window did not open with Fashe theme 1.3.
+* Fixed: the Instagram section no longer sends a request on every page view.
 
 = 1.0.0 =
 * Initial release.

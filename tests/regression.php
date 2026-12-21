@@ -72,6 +72,22 @@ foreach ( $lab_m[1] as $lab_v ) {
 	$lab_to[] = is_array( $lab_v ) ? $lab_v['recipient'] : 'unreadable';
 }
 lab_check( '[fix] demo: every contact form writes to the site administrator', $lab_to && array( '[_site_admin_email]' ) === array_values( array_unique( $lab_to ) ) );
+lab_check( '[fix] demo: no contact form sends from a foreign domain', ! preg_match( '/wordpress@(?!example\.com)/', $lab_xml ) );
+lab_check( '[fix] demo: no Instagram posts of a person', ! preg_match( '#cdninstagram|instagram\.com/p/#', $lab_xml ) );
+
+// The import gives those forms a sender on this site's domain.
+if ( ! class_exists( 'WPCF7_ContactFormTemplate' ) ) {
+	eval( 'class WPCF7_ContactFormTemplate { static function from_email() { return "wordpress@this-site.test"; } }' );
+}
+$lab_id   = wp_insert_post( array( 'post_type' => 'wpcf7_contact_form', 'post_title' => 'Lab', 'post_status' => 'publish' ) );
+$lab_mail = array( 'sender' => '[your-name] <wordpress@example.com>', 'body' => "It's a \\ \"test\"" );
+update_post_meta( $lab_id, '_mail', wp_slash( $lab_mail ) );
+if ( function_exists( $lab_name . '_set_demo_form_sender' ) ) {
+	call_user_func( $lab_name . '_set_demo_form_sender' );
+}
+$lab_mail['sender'] = '[your-name] <' . WPCF7_ContactFormTemplate::from_email() . '>';
+lab_check( '[fix] demo: the imported form gets a sender of this site, and nothing else changes', $lab_mail === get_post_meta( $lab_id, '_mail', true ), get_post_meta( $lab_id, '_mail', true ) );
+wp_delete_post( $lab_id, true );
 
 // Text that looks like a tag stays text. The browser decodes an attribute or a localized value once.
 $lab_text = 'See &lt;em data-marker="1"&gt;us&lt;/em&gt; <b>now</b> &amp; "here"';
@@ -93,6 +109,12 @@ lab_check( '[fix] video: the address cannot end the attribute that the theme bui
 foreach ( array( 'https://www.youtube.com/embed/abc?rel=0&start=5', '//player.vimeo.com/video/1', '#' ) as $lab_u ) {
 	lab_check( "video: $lab_u reaches the script unchanged", $lab_u === $lab_url( $lab_u ), $lab_url( $lab_u ) );
 }
+
+// The theme's Bootstrap 5 reads other attributes than Bootstrap 4 did.
+$lab_html = lab_widget( 'fashe-banner-video', array( 'bannervideo_videourl' => array( 'url' => '#' ) ) );
+lab_check( '[fix] video: the window opens and closes with Bootstrap 4 and 5', false !== strpos( $lab_html, 'data-target="#modal-video-01" data-bs-toggle="modal" data-bs-target="#modal-video-01"' ) && 3 === substr_count( $lab_html, 'data-dismiss="modal" data-bs-dismiss="modal"' ) );
+$lab_src = file_get_contents( WP_PLUGIN_DIR . '/fashe-companion/inc/elementor-widgets/widgets/fashe-our-products.php' );
+lab_check( '[fix] products: so do the tabs', 4 === substr_count( $lab_src, 'data-toggle="tab" data-bs-toggle="tab"' ) );
 
 // Drafts. The Elementor editor renders widgets in an admin request.
 $lab_ids = array();
