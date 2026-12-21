@@ -182,11 +182,12 @@ class Fashe_Contact extends Widget_Base {
      wp_enqueue_script( 'maps-googleapis' );
      wp_enqueue_script( 'fashe-map-custom' );
 
-     if( !empty( $settings['map_markertext'] ) ){
-        wp_localize_script( 'fashe-map-custom', 'fashemapmarkertext', array(
-            'map_markertext' => esc_html( $settings['map_markertext'] )
-        ) );
-     }
+     // The script shows this text as HTML, and wp_localize_script() decodes entities
+     // once. Encode it once more, so that text that looks like a tag stays text.
+     $markertext = isset( $settings['map_markertext'] ) ? $settings['map_markertext'] : '';
+     wp_localize_script( 'fashe-map-custom', 'fashemapmarkertext', array(
+        'map_markertext' => htmlspecialchars( wp_kses_post( $markertext ), ENT_QUOTES, 'UTF-8' )
+     ) );
 
 
     ?>

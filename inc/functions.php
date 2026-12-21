@@ -40,6 +40,7 @@ if( !defined( 'WPINC' ) ){
                 <?php
                     $args = array(
                         'post_type' => 'product',
+                        'post_status' => 'publish',
                         'posts_per_page' => esc_html( $postnumber ),
                         'tax_query' => array(
                                 array(
@@ -76,6 +77,7 @@ if( !defined( 'WPINC' ) ){
                 <?php   
                 $args = array(
                     'post_type'      => 'post',
+                    'post_status'    => 'publish', // Without it the Elementor editor also lists other people's drafts.
                     'posts_per_page' => esc_html( $postnumber ),
                 );
                 
@@ -164,6 +166,7 @@ if( !defined( 'WPINC' ) ){
                         <?php
                             $args = array(
                                 'post_type' => 'product',
+                                'post_status' => 'publish',
                                 'posts_per_page' => esc_html( $postnumber ),
                                 'tax_query' => array(
                                         array(

@@ -3,10 +3,9 @@
 * Plugin Name:          Fashe Companion
 * Plugin URI:           https://colorlib.com/wp/themes/fashe/
 * Description:          Fashe Companion is a companion for Fashe theme.
-* Version:              1.3
+* Version:              1.3.1
 * Author:               Colorlib
 * Author URI:           https://colorlib.com/
-* Tested up to:         5.1
 * Requires:             4.6 or higher
 * License:              GPLv3 or later
 * License URI:          http://www.gnu.org/licenses/gpl-3.0.html
@@ -42,7 +41,7 @@ if( !defined( 'WPINC' ) ){
 
 // Define version constant
 if( !defined( 'FASHE_COMPANION_VERSION' ) ){
-    define( 'FASHE_COMPANION_VERSION', '1.2' );
+    define( 'FASHE_COMPANION_VERSION', '1.3.1' );
 }
 
 // Define dir path constant

@@ -175,7 +175,9 @@ class Fashe_Banner_Video extends Widget_Base {
             <div class="video-mo-01">
                 <?php 
                 if( !empty( $settings['bannervideo_videourl']['url'] ) ){
-                    echo '<div class="videoframe" data-videourl="'.esc_url( $settings['bannervideo_videourl']['url'] ).'"></div>';
+                    // The theme's script builds HTML from this value after the browser decoded
+                    // it, so entities need another layer. esc_attr() would leave them as they are.
+                    echo '<div class="videoframe" data-videourl="'.htmlspecialchars( esc_url_raw( $settings['bannervideo_videourl']['url'] ), ENT_QUOTES, 'UTF-8' ).'"></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
                 }
                 ?>
             </div>
