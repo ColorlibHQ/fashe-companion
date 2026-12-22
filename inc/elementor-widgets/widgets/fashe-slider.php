@@ -68,7 +68,7 @@ class Fashe_Slider extends Widget_Base {
             'fasheslider', [
                 'label' => __( 'Create Slider', 'fashe-companion' ),
                 'type' => Controls_Manager::REPEATER,
-                'title_field' => '{{{ label }}}',
+                'title_field' => '{{ label }}',
                 'fields' => [
                     [
                         'name' => 'label',
@@ -380,7 +380,8 @@ class Fashe_Slider extends Widget_Base {
                 });
 
 
-                $('.slick1').slick({
+                // Slick would take options, HTML included, from this attribute.
+                $('.slick1').removeAttr('data-slick').slick({
                     slidesToShow: 1,
                     slidesToScroll: 1,
                     fade: true,

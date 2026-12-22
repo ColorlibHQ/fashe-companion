@@ -56,7 +56,7 @@ class Fashe_Shipping extends Widget_Base {
             'shippingcontent', [
                 'label' => __( 'Shipping Information', 'fashe-companion' ),
                 'type'  => Controls_Manager::REPEATER,
-                'title_field' => '{{{ label }}}',
+                'title_field' => '{{ label }}',
                 'fields' => [
                     [
                         'name' => 'label',

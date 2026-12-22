@@ -2,9 +2,9 @@
 Contributors: colorlibplugins, silkalns
 Tags: woocommerce, widgets, plugin, demo, companion, home page, one page, parallax, social, portfolio, projects
 Requires at least: 4.6
-Tested up to: 5.1
+Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: trunk
+Stable tag: 1.3.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -53,6 +53,17 @@ Currently it works only with Fashe theme.
 You can still use Fashe theme without this plugin but you won't be able to import demo content and use theme specific options that you see on front page of theme demo.
 
 == Changelog ==
+
+= 1.3.1 =
+* Security: the marker text of the map and the address of the Banner Video widget could turn into HTML in the visitor's browser, although they were saved as text.
+* Security: a contributor could place content in a post that changed the settings of the sliders and added HTML to them.
+* Security: the blog and product sections no longer list drafts of other users in the Elementor editor.
+* Security: the demo content no longer contains an Instagram token and a Google Maps key. If you imported the demo before, enter your own keys in the Customizer.
+* Security: the demo content no longer contains the Instagram posts of a person.
+* Security: the contact form of the demo content sent its messages to a private address. It now uses the administrator address of your site. If you imported the demo before, check the "To" address under Contact > Contact Forms > Mail.
+* Fixed: the map did not appear when the marker text was empty.
+* Fixed: the product tabs and the video window did not open with Fashe theme 1.3.
+* Fixed: the Instagram section no longer sends a request on every page view.
 
 = 1.0.0 =
 * Initial release.

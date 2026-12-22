@@ -67,7 +67,7 @@ class Fashe_Product_Categories extends Widget_Base {
             'pcatone', [
                 'label' => __( 'Set Category', 'fashe-companion' ),
                 'type' => Controls_Manager::REPEATER,
-                'title_field' => '{{{ label }}}',
+                'title_field' => '{{ label }}',
                 'fields' => [
                     [
                         'name' => 'label',
@@ -93,7 +93,7 @@ class Fashe_Product_Categories extends Widget_Base {
             'pcattwo', [
                 'label' => __( 'Set Category', 'fashe-companion' ),
                 'type' => Controls_Manager::REPEATER,
-                'title_field' => '{{{ label }}}',
+                'title_field' => '{{ label }}',
                 'fields' => [
                     [
                         'name' => 'label',
@@ -119,7 +119,7 @@ class Fashe_Product_Categories extends Widget_Base {
             'pcatthree', [
                 'label' => __( 'Set Category', 'fashe-companion' ),
                 'type' => Controls_Manager::REPEATER,
-                'title_field' => '{{{ label }}}',
+                'title_field' => '{{ label }}',
                 'fields' => [
                     [
                         'name' => 'label',

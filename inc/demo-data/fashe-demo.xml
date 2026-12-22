@@ -35,8 +35,8 @@
 	<wp:base_site_url>http://spondan.com/fashe</wp:base_site_url>
 	<wp:base_blog_url>http://spondan.com/fashe</wp:base_blog_url>
 
-	<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[spndev]]></wp:author_login><wp:author_email><![CDATA[abiralo@msn.com]]></wp:author_email><wp:author_display_name><![CDATA[spndev]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
-	<wp:author><wp:author_id>2</wp:author_id><wp:author_login><![CDATA[spn2]]></wp:author_login><wp:author_email><![CDATA[a@a.com]]></wp:author_email><wp:author_display_name><![CDATA[spn2]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[spndev]]></wp:author_login><wp:author_email><![CDATA[demo@example.com]]></wp:author_email><wp:author_display_name><![CDATA[spndev]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
+	<wp:author><wp:author_id>2</wp:author_id><wp:author_login><![CDATA[spn2]]></wp:author_login><wp:author_email><![CDATA[demo@example.com]]></wp:author_email><wp:author_display_name><![CDATA[spn2]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 	<wp:category>
 		<wp:term_id>1</wp:term_id>
@@ -2429,35 +2429,6 @@ As a new WordPress user, you should go to <a href="http://spondan.com/fashe/wp-a
                             on June 11, 2018
                                 <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry&#8217;s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into [&hellip;]</p>
     </section>
-			    <section>
-        <h3>@ FOLLOW US ON INSTAGRAM</h3>
-                <img src="https://scontent.cdninstagram.com/vp/2f1cab9465a3ee9abfe6ec1df0200b7a/5C66E6A8/t51.2885-15/sh0.08/e35/s640x640/42676979_305459586710785_1628546185925355693_n.jpg" alt="IMG-INSTAGRAM">
-                <a href="https://www.instagram.com/p/Bo0s9jZnNbY/">
-                        663
-                            Photo by @foysalimran                        
-                </a>
-                <img src="https://scontent.cdninstagram.com/vp/0a62e6c56aaad05f724aa72d0a72baa0/5C6A1542/t51.2885-15/sh0.08/e35/s640x640/40344708_104799737104236_9153508441557522855_n.jpg" alt="IMG-INSTAGRAM">
-                <a href="https://www.instagram.com/p/Bntvu0RF-Bs/">
-                        363
-                            Photo by @foysalimran                        
-                </a>
-                <img src="https://scontent.cdninstagram.com/vp/98d14c1776a9985b81007a06c7e6366a/5C645257/t51.2885-15/sh0.08/e35/s640x640/41432097_1847908285301662_6782513808503352080_n.jpg" alt="IMG-INSTAGRAM">
-                <a href="https://www.instagram.com/p/BnonEU9FxQZ/">
-                        453
-                            Photo by @foysalimran                        
-                </a>
-                <img src="https://scontent.cdninstagram.com/vp/21b132047c492af2130561fd12bec83b/5C70F8D6/t51.2885-15/sh0.08/e35/s640x640/40298723_188479378613982_7813035301923045294_n.jpg" alt="IMG-INSTAGRAM">
-                <a href="https://www.instagram.com/p/BnhBNB9lyej/">
-                        349
-                            Photo by @foysalimran                        
-                </a>
-                <img src="https://scontent.cdninstagram.com/vp/e6de4f19b276a8a75366f4fe60bda89c/5C7F86EE/t51.2885-15/sh0.08/e35/s640x640/37524090_156313811938654_1657075357120963209_n.jpg" alt="IMG-INSTAGRAM">
-                <a href="https://www.instagram.com/p/BnbC0ORlJTs/">
-                        454
-                                                <p>Gulshan Lake Side</p>
-                            Photo by @foysalimran                        
-                </a>
-    </section>
     <!-- Shipping -->
     <section>
                 <h4>Free Delivery Worldwide</h4><a href="#">Click here for more info</a>            
@@ -2700,36 +2671,6 @@ By spndev
 on June 11, 2018
 
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into […]
-
-</section><section>
-<h3>@ FOLLOW US ON INSTAGRAM</h3>
-<img src="https://scontent.cdninstagram.com/vp/2f1cab9465a3ee9abfe6ec1df0200b7a/5C66E6A8/t51.2885-15/sh0.08/e35/s640x640/42676979_305459586710785_1628546185925355693_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/Bo0s9jZnNbY/">
-663
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/0a62e6c56aaad05f724aa72d0a72baa0/5C6A1542/t51.2885-15/sh0.08/e35/s640x640/40344708_104799737104236_9153508441557522855_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/Bntvu0RF-Bs/">
-363
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/98d14c1776a9985b81007a06c7e6366a/5C645257/t51.2885-15/sh0.08/e35/s640x640/41432097_1847908285301662_6782513808503352080_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/BnonEU9FxQZ/">
-453
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/21b132047c492af2130561fd12bec83b/5C70F8D6/t51.2885-15/sh0.08/e35/s640x640/40298723_188479378613982_7813035301923045294_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/BnhBNB9lyej/">
-349
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/e6de4f19b276a8a75366f4fe60bda89c/5C7F86EE/t51.2885-15/sh0.08/e35/s640x640/37524090_156313811938654_1657075357120963209_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/BnbC0ORlJTs/">
-454</a>
-
-Gulshan Lake Side
-
-Photo by @foysalimran
 
 </section><!-- Shipping -->
 
@@ -3032,36 +2973,6 @@ By spndev
 on June 11, 2018
 
 Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into […]
-
-</section><section>
-<h3>@ FOLLOW US ON INSTAGRAM</h3>
-<img src="https://scontent.cdninstagram.com/vp/2f1cab9465a3ee9abfe6ec1df0200b7a/5C66E6A8/t51.2885-15/sh0.08/e35/s640x640/42676979_305459586710785_1628546185925355693_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/Bo0s9jZnNbY/">
-663
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/0a62e6c56aaad05f724aa72d0a72baa0/5C6A1542/t51.2885-15/sh0.08/e35/s640x640/40344708_104799737104236_9153508441557522855_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/Bntvu0RF-Bs/">
-363
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/98d14c1776a9985b81007a06c7e6366a/5C645257/t51.2885-15/sh0.08/e35/s640x640/41432097_1847908285301662_6782513808503352080_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/BnonEU9FxQZ/">
-453
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/21b132047c492af2130561fd12bec83b/5C70F8D6/t51.2885-15/sh0.08/e35/s640x640/40298723_188479378613982_7813035301923045294_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/BnhBNB9lyej/">
-349
-Photo by @foysalimran
-</a>
-<img src="https://scontent.cdninstagram.com/vp/e6de4f19b276a8a75366f4fe60bda89c/5C7F86EE/t51.2885-15/sh0.08/e35/s640x640/37524090_156313811938654_1657075357120963209_n.jpg" alt="IMG-INSTAGRAM" />
-<a href="https://www.instagram.com/p/BnbC0ORlJTs/">
-454</a>
-
-Gulshan Lake Side
-
-Photo by @foysalimran
 
 </section><!-- Shipping -->
 
@@ -5983,8 +5894,8 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
                 <div class="w-size25">
                 [submit class:flex-c-m class:size2 class:bg1 class:bo-rad-23 class:hov1 class:m-text3 class:trans-0-4 "Send"]
                 </div>
-My WordPress Website "[your-subject]"
-[your-name] <wordpress@spondan.com>
+[_site_title] "[your-subject]"
+[your-name] <wordpress@example.com>
 From: [your-name] <[your-email]>
 Subject: [your-subject]
 
@@ -5992,22 +5903,22 @@ Message Body:
 [your-message]
 
 -- 
-This e-mail was sent from a contact form on My WordPress Website (http://spondan.com/fashe)
-abiralo@msn.com
+This e-mail was sent from a contact form on [_site_title] ([_site_url])
+[_site_admin_email]
 Reply-To: [your-email]
 
 0
 0
 
-My WordPress Website "[your-subject]"
-My WordPress Website <wordpress@spondan.com>
+[_site_title] "[your-subject]"
+[_site_title] <wordpress@example.com>
 Message Body:
 [your-message]
 
 -- 
-This e-mail was sent from a contact form on My WordPress Website (http://spondan.com/fashe)
+This e-mail was sent from a contact form on [_site_title] ([_site_url])
 [your-email]
-Reply-To: abiralo@msn.com
+Reply-To: [_site_admin_email]
 
 0
 0
@@ -6038,22 +5949,22 @@ The field is too short.]]></content:encoded>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_mail_2]]></wp:meta_key>
-			<wp:meta_value><![CDATA[a:9:{s:6:"active";b:0;s:7:"subject";s:37:"My WordPress Website "[your-subject]"";s:6:"sender";s:44:"My WordPress Website <wordpress@spondan.com>";s:4:"body";s:125:"Message Body:
+			<wp:meta_value><![CDATA[a:9:{s:6:"active";b:0;s:7:"subject";s:30:"[_site_title] "[your-subject]"";s:6:"sender";s:37:"[_site_title] <wordpress@example.com>";s:4:"body";s:105:"Message Body:
 [your-message]
 
 -- 
-This e-mail was sent from a contact form on My WordPress Website (http://spondan.com/fashe)";s:9:"recipient";s:12:"[your-email]";s:18:"additional_headers";s:25:"Reply-To: abiralo@msn.com";s:11:"attachments";s:0:"";s:8:"use_html";i:0;s:13:"exclude_blank";i:0;}]]></wp:meta_value>
+This e-mail was sent from a contact form on [_site_title] ([_site_url])";s:9:"recipient";s:12:"[your-email]";s:18:"additional_headers";s:29:"Reply-To: [_site_admin_email]";s:11:"attachments";s:0:"";s:8:"use_html";i:0;s:13:"exclude_blank";i:0;}]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_mail]]></wp:meta_key>
-			<wp:meta_value><![CDATA[a:8:{s:7:"subject";s:37:"My WordPress Website "[your-subject]"";s:6:"sender";s:35:"[your-name] <wordpress@spondan.com>";s:4:"body";s:183:"From: [your-name] <[your-email]>
+			<wp:meta_value><![CDATA[a:8:{s:7:"subject";s:30:"[_site_title] "[your-subject]"";s:6:"sender";s:35:"[your-name] <wordpress@example.com>";s:4:"body";s:163:"From: [your-name] <[your-email]>
 Subject: [your-subject]
 
 Message Body:
 [your-message]
 
 -- 
-This e-mail was sent from a contact form on My WordPress Website (http://spondan.com/fashe)";s:9:"recipient";s:15:"abiralo@msn.com";s:18:"additional_headers";s:22:"Reply-To: [your-email]";s:11:"attachments";s:0:"";s:8:"use_html";i:0;s:13:"exclude_blank";i:0;}]]></wp:meta_value>
+This e-mail was sent from a contact form on [_site_title] ([_site_url])";s:9:"recipient";s:19:"[_site_admin_email]";s:18:"additional_headers";s:22:"Reply-To: [your-email]";s:11:"attachments";s:0:"";s:8:"use_html";i:0;s:13:"exclude_blank";i:0;}]]></wp:meta_value>
 		</wp:postmeta>
 		<wp:postmeta>
 			<wp:meta_key><![CDATA[_form]]></wp:meta_key>

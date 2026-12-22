@@ -176,7 +176,8 @@ class Fashe_Feature_Products extends Widget_Base {
 
                     /*[ Slick2 ]
                     ===========================================================*/
-                    $('.slick2').slick({
+                    // Slick would take options, HTML included, from this attribute.
+                    $('.slick2').removeAttr('data-slick').slick({
                         slidesToShow: 4,
                         slidesToScroll: 4,
                         infinite: true,

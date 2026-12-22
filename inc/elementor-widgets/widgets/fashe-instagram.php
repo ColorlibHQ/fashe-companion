@@ -127,8 +127,8 @@ class Fashe_Instagram extends Widget_Base {
     $api = fashe_instagram_instance();
 
     $getitems   = $api->get_items( $settings['img_limit'], $settings['img_width'] );
-    $items      = $getitems['items'];
-    $username   = $getitems['username'];
+    $items      = is_array( $getitems ) ? $getitems['items'] : array();
+    $username   = is_array( $getitems ) ? $getitems['username'] : '';
     ?>
     <section class="instagram p-t-20">
         <?php 

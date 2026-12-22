@@ -155,7 +155,7 @@ class Fashe_Banner_Video extends Widget_Base {
                     echo '<h3 class="l-text1 fs-35-sm">'.esc_html( $settings['bannervideo_titletwo'] ).'</h3>';
                 }
                 ?>
-                <span class="btn-play s-text4 hov5 cs-pointer p-t-25" data-toggle="modal" data-target="#modal-video-01">
+                <span class="btn-play s-text4 hov5 cs-pointer p-t-25" data-toggle="modal" data-target="#modal-video-01" data-bs-toggle="modal" data-bs-target="#modal-video-01">
                     <i class="fa fa-play" aria-hidden="true"></i>
                     <?php 
                     if( !empty( $settings['bannervideo_linktext'] ) ){
@@ -167,15 +167,17 @@ class Fashe_Banner_Video extends Widget_Base {
         </div>
     </section>
     
-    <div class="modal fade" id="modal-video-01" tabindex="-1" data-dismiss="modal" role="dialog" aria-hidden="true">
-    <div class="modal-dialog" role="document" data-dismiss="modal">
-        <div class="close-mo-video-01 trans-0-4 teste" data-dismiss="modal" aria-label="Close">&times;</div>
+    <div class="modal fade" id="modal-video-01" tabindex="-1" data-dismiss="modal" data-bs-dismiss="modal" role="dialog" aria-hidden="true">
+    <div class="modal-dialog" role="document" data-dismiss="modal" data-bs-dismiss="modal">
+        <div class="close-mo-video-01 trans-0-4 teste" data-dismiss="modal" data-bs-dismiss="modal" aria-label="Close">&times;</div>
 
         <div class="wrap-video-mo-01">
             <div class="video-mo-01">
                 <?php 
                 if( !empty( $settings['bannervideo_videourl']['url'] ) ){
-                    echo '<div class="videoframe" data-videourl="'.esc_url( $settings['bannervideo_videourl']['url'] ).'"></div>';
+                    // The theme's script builds HTML from this value after the browser decoded
+                    // it, so entities need another layer. esc_attr() would leave them as they are.
+                    echo '<div class="videoframe" data-videourl="'.htmlspecialchars( esc_url_raw( $settings['bannervideo_videourl']['url'] ), ENT_QUOTES, 'UTF-8' ).'"></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
                 }
                 ?>
             </div>
